@@ -3,7 +3,17 @@ entries:
   helm:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-06-02T09:51:01.560877+05:30"
+    created: "2026-06-02T15:50:47.565796+05:30"
+    description: A Helm chart for Kubernetes
+    digest: c1311e26f8090e5ad093cfa5b79e559b10e2b60be3b2d1c6525630a8f6015f50
+    name: helm
+    type: application
+    urls:
+    - helm-0.1.1.tgz
+    version: 0.1.1
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-06-02T15:50:47.564707+05:30"
     description: A Helm chart for Kubernetes
     digest: 7b8f8c2d18b5df91c24863a612196b4e486cc2eceef656d4a92477d708e884da
     name: helm
@@ -11,4 +21,4 @@ entries:
     urls:
     - helm-0.1.0.tgz
     version: 0.1.0
-generated: "2026-06-02T09:51:01.560051+05:30"
+generated: "2026-06-02T15:50:47.563249+05:30"
